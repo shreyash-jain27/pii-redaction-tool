@@ -1,0 +1,17 @@
+{
+  "input": "..\\Red Herring Prospectus.docx",
+  "output": "..\\Red Herring Prospectus - Redacted.docx",
+  "seconds": 62.2,
+  "total_redactions": 3735,
+  "counts_by_entity": {
+    "ORGANIZATION": 1371,
+    "PERSON": 270,
+    "IN_ADDRESS_PIN": 46,
+    "LOCATION": 76,
+    "EMAIL_ADDRESS": 104,
+    "PHONE_NUMBER": 39,
+    "URL": 51,
+    "ORGANIZATION*": 1405,
+    "PERSON*": 373
+  }
+}
